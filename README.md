@@ -9,7 +9,7 @@
 The report is composed of **3 interactive pages**, each addressing a different analytical angle:
 
 ### 1. Vue Globale du Marché (Market Overview)
-![Dashboard 1](dashboard_1.png)
+![Dashboard 1](DASHBOARD_SCREENSHOTS/dashboard_1.png)
 
 - **KPIs:** Total number of listings, number of cities, average market price
 - **Bar chart:** Distribution of listings by city (Casablanca, Tanger, Rabat, etc.)
@@ -19,7 +19,7 @@ The report is composed of **3 interactive pages**, each addressing a different a
 ---
 
 ### 2. Analyse des Prix & Tendances (Price & Trend Analysis)
-![Dashboard 2](dashboard_2.png)
+![Dashboard 2](DASHBOARD_SCREENSHOTS/dashboard_2.png)
 
 - **KPIs:** Average price (2.40M MAD), average surface area (179.70 m²)
 - **Scatter plot:** Price vs. Surface area, color-coded by city
@@ -30,7 +30,7 @@ The report is composed of **3 interactive pages**, each addressing a different a
 ---
 
 ### 3. Intelligence Géographique Immobilière (Geographic Real Estate Intelligence)
-![Dashboard 3](dashboard_3.png)
+![Dashboard 3](DASHBOARD_SCREENSHOTS/dashboard_3.png)
 
 - **Bar chart:** Average price per city (top cities: Rabat, Tanger, Temara…)
 - **Map visual:** Geographic price distribution across Morocco (bubble map)
@@ -42,10 +42,12 @@ The report is composed of **3 interactive pages**, each addressing a different a
 
 ```
 📁 Avito_PowerBI_Project/
-├── 📄 Avito_Vue_Global.pbix       # Main Power BI report file
-├── 🖼️ dashboard_1.png             # Screenshot – Market Overview
-├── 🖼️ dashboard_2.png             # Screenshot – Price & Trend Analysis
-├── 🖼️ dashboard_3.png             # Screenshot – Geographic Intelligence
+├── 📁 DASHBOARD_SCREENSHOTS/
+│   ├── 🖼️ dashboard_1.png         # Screenshot – Market Overview
+│   ├── 🖼️ dashboard_2.png         # Screenshot – Price & Trend Analysis
+│   └── 🖼️ dashboard_3.png         # Screenshot – Geographic Intelligence
+├── 📁 POWER_BI/
+│   └── 📄 Avito_Vue_Global.pbix   # Main Power BI report file
 └── 📄 README.md                   # Project documentation
 ```
 
